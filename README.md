@@ -16,13 +16,13 @@ KPI cards, app market share, status mix, state-wise amount, daily trend, and tra
 
 ### Peak Usage Patterns
 
-![Peak Usage Patterns](screenshots/02_peak_patterns.png)
+![Peak Usage Patterns](screenshots/02_peak_patterns.jpg)
 
 Hour × weekday heatmap, evening peak at **7–8 PM**, and bank-wise amount ranking.
 
 ### Risk & Cashback Insights
 
-![Risk Cashback Insights](screenshots/03_risk_insights.png)
+![Risk Cashback Insights](screenshots/03_risk_insights.jpg)
 
 Fraud flags, cashback totals, success mix, and weekday volume comparison.
 
@@ -118,9 +118,9 @@ Optional: load the `data` sheet into Power BI / Power Query for your own visuals
 ├── .gitignore
 └── screenshots/
     ├── 01_dashboard_overview.png
-    ├── 02_peak_patterns.png
-    ├── 03_risk_insights.png
-    └── upi-icon.png
+    ├── 02_peak_patterns.jpg
+    ├── 03_risk_insights.jpg
+    └── upi-icon.jpg
 ```
 
 The large Excel source is intentionally **gitignored**. Add a download link (Google Drive / OneDrive / Dropbox) below if you host it elsewhere:
