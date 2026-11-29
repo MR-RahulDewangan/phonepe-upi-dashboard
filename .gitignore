@@ -1,0 +1,21 @@
+# Large Excel workbooks (too big for GitHub)
+*.xlsx
+*.xls
+*.xlsm
+!screenshots/**
+
+# Temp / OS
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local extracts
+dashboard_assets/
+FNP dataset/
