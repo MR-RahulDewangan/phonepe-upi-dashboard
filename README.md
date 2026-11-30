@@ -125,7 +125,7 @@ Optional: load the `data` sheet into Power BI / Power Query for your own visuals
 
 The large Excel source is intentionally **gitignored**. Add a download link (Google Drive / OneDrive / Dropbox) below if you host it elsewhere:
 
-**Full dataset:** _[add your cloud link here]_
+**Full dataset:** https://docs.google.com/spreadsheets/d/19cWx3isO6qyzxitJP601byNk7LKy4B9n/edit?usp=sharing&ouid=102528583969961579117&rtpof=true&sd=true
 
 ---
 
